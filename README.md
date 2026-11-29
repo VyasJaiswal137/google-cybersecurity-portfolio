@@ -65,8 +65,4 @@
     * **[Activity 07 - Investigating a parking lot USB](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2007%20-%20Investigating%20a%20parking%20lot%20USB)**
     * **[Activity 08 - Filtering malicious emails](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2008%20-%20Filtering%20malicious%20emails)**
     * **[Activity 09 - PASTA Threat Model](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2009%20-%20PASTA%20Threat%20Model)**
-  * **Module Notes:**
-    * **[Module 1 Notes](./05-Assets-Threats-and-Vulnerabilities/Course-5-notes/Module%201.md)**
-    * **[Module 2 Notes](./05-Assets-Threats-and-Vulnerabilities/Course-5-notes/Module%202.md)**
-    * **[Module 3 Notes](./05-Assets-Threats-and-Vulnerabilities/Course-5-notes/Module%203.md)**
-    * **[Module 4 Notes](./05-Assets-Threats-and-Vulnerabilities/Course-5-notes/Module%204.md)**
+
