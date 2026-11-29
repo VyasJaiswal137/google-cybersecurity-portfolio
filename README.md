@@ -16,6 +16,7 @@
   * **Course 2: Play It Safe: Manage Security Risks** — Completed ([View Summary & Project](./02-risk-management/Course-2-summary.md))
   * **Course 3: Connect and Protect: Networks and Network Security** — Completed ([View Summary & Project](./03-network-and-network-security/summary.md))
   * **Course 4: Tools of the Trade: Linux and SQL** — Completed ([View Summary & Project](./04-Linux-and-SQL/summary.md))
+  * **Course 5: Assets, Threats, and Vulnerabilities** — Completed ([View Summary & Project](./05-assets-threats-vulnerabilities/summary.md))
 
 ---
 
@@ -50,3 +51,17 @@
     * **[Activity 5 - More Filters 1](./04-Linux-and-SQL/Course-4-Activities/Activity%205%20-%20More%20FIlters%201/More%20Filters%201.md)**
     * **[Activity 6 - More Filters 2](./04-Linux-and-SQL/Course-4-Activities/Activity%206%20-%20More%20FIlters%202/More%20Filters%202.md)**
     * **[Activity 7 - Joining Tables](./04-Linux-and-SQL/Course-4-Activities/Activity%207%20-%20Joining%20Tables/Join%20Tables%20in%20SQL.md)**
+
+* **[Course 5: Assets, Threats, and Vulnerabilities](./05-assets-threats-vulnerabilities/summary.md)**
+  * Explored the intersection of data privacy, threat actor psychology, and vulnerability management. Covered the data lifecycle, encryption (symmetric/asymmetric), hashing, the OWASP Top 10, social engineering tactics, and threat modeling frameworks (PASTA, STRIDE).
+  * **Featured Project:** **[Vulnerability Assessment Report](./05-assets-threats-vulnerabilities/Course-5-Projects/Vulnerability-Assessment-Report.md)** — Conducted a qualitative risk analysis for a public-facing database server using NIST SP 800-30 Rev. 1. Evaluated potential threat sources and events, scored their likelihood and severity, and proposed a robust remediation strategy (MFA, RBAC, IP allow-listing).
+  * **Activities:**
+    * **[Activity 01 - Asset Classification](./05-assets-threats-vulnerabilities/Course-5-Activities/Activity%2001%20-%20Asset%20classification/Asset_Classification.md)**
+    * **[Activity 02 - Risk Classification](./05-assets-threats-vulnerabilities/Course-5-Activities/Activity%2002%20-%20Risk%20Classification/Risk_Classification.md)**
+    * **[Activity 03 - Data Leak Report](./05-assets-threats-vulnerabilities/Course-5-Activities/Activity%2003%20-%20Data%20Leak%20Report/Data_Leak_Report.md)**
+    * **[Activity 04 - Decrypt an Encrypted Message](./05-assets-threats-vulnerabilities/Course-5-Activities/Activity%2004%20-%20Decrypt%20an%20encrypted%20message/Decryption_Lab.md)**
+    * **[Activity 05 - Create Hash Values](./05-assets-threats-vulnerabilities/Course-5-Activities/Activity%2005%20-%20Create%20hash%20values/Hash_Values.md)**
+    * **[Activity 06 - Investigating Unknown Transaction](./05-assets-threats-vulnerabilities/Course-5-Activities/Activity%2006%20-%20Investigating%20Unknown%20Transaction/Access_Controls_Worksheet.md)**
+    * **[Activity 07 - Investigating a Parking Lot USB](./05-assets-threats-vulnerabilities/Course-5-Activities/Activity%2007%20-%20Investigating%20a%20parking%20lot%20USB/USB_Exercise.md)**
+    * **[Activity 08 - Filtering Malicious Emails](./05-assets-threats-vulnerabilities/Course-5-Activities/Activity%2008%20-%20Filtering%20malicious%20emails/Spear_Phishing_Investigation.md)**
+    * **[Activity 09 - PASTA Threat Model](./05-assets-threats-vulnerabilities/Course-5-Activities/Activity%2009%20-%20PASTA%20Threat%20Model/PASTA_Worksheet.md)**
