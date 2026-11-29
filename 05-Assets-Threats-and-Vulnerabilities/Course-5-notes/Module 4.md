@@ -68,7 +68,7 @@ To prevent SQL injections, developers must escape user inputs by implementing:
 ## 4. Threat Modeling Frameworks
 
 Threat modeling is the strategic process of identifying assets, their vulnerabilities, and how they are exposed to threats. Ideally, it is performed before, during, and after application development. Several frameworks exist to streamline this process:
-
+![Threat_Model](./Threat_Model_Cycle.png)
 - **STRIDE:** Developed by Microsoft, focusing on six attack vectors: Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, and Elevation of privilege.
 - **PASTA (Process of Attack Simulation and Threat Analysis):** A risk-centric, evidence-based framework developed by OWASP leaders to discover viable threats.
 - **Trike:** A security-focused framework.
