@@ -41,6 +41,8 @@ The threat actor employed three primary techniques to make the message appear le
 
 The download links in the email redirect to a suspicious login form.
 
-*(Insert the provided screenshot of the ExecuTalk login page here)*
+<p align="center">
+  <img src="./Website.png" alt="PhishingWebsite!" width="700">
+</p>
 
 When inspecting the URL of the login form, it reads `my.site.net/pwnexecs/`. This domain has no relation to legitimate software companies. The directory name "pwnexecs" strongly suggests malicious intent, using a common abbreviation for "pwned executives." Furthermore, the presence of a "Continue with Google" button on this generic form is a common tactic used to harvest third-party authentication credentials. The message should immediately be quarantined, and the executive should be advised not to click any further links.
