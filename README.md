@@ -5,7 +5,7 @@
 ---
 
 ## 📬 Connect with Me
-* **LinkedIn:** [[www.linkedin.com/in/vyas-jaiswal-036873422]](https://www.linkedin.com/in/vyas-jaiswal-036873422])
+* **LinkedIn:** [[www.linkedin.com/in/vyas-jaiswal-036873422]](www.linkedin.com/in/vyas-jaiswal-137x77])
 * **Email:** [vyasjaiswalc7@gmail.com]
 
 ---
