@@ -20,7 +20,7 @@
 
 ---
 
-## 📂 Portfolio Projects & Notes
+## 📂 Portfolio Projects & Activity
 
 * **[Course 1: Foundations & Security Domains Overview](./01-foundations/foundations-summary.md)**
   * A structured breakdown of the 8 CISSP domains, threat landscape evolution, core security frameworks (CIA Triad, NIST), and foundational analyst tools.
