@@ -13,7 +13,7 @@ To view the contents and existing permissions of the `/home/analyst/projects` di
 
 ```bash
 ls -la
-````
+```
 
 ![Initial file and directory permissions](Picture1.png)
 
@@ -94,7 +94,7 @@ I removed write permissions from the owner and group and ensured that the group 
 
 ```bash
 chmod u-w,g-w,g+r .project_x.txt
-````
+```
 
 This means:
 
