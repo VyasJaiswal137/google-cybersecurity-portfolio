@@ -52,7 +52,7 @@
     * **[Activity 6 - More Filters 2](./04-Linux-and-SQL/Course-4-Activities/Activity%206%20-%20More%20FIlters%202/More%20Filters%202.md)**
     * **[Activity 7 - Joining Tables](./04-Linux-and-SQL/Course-4-Activities/Activity%207%20-%20Joining%20Tables/Join%20Tables%20in%20SQL.md)**
 
-* **[Course 5: Assets, Threats, and Vulnerabilities](./05-Assets-Threats-and-Vulnerabilities)**
+* **Course 5: Assets, Threats, and Vulnerabilities** — Completed ([View Summary & Projects](./05-Assets-Threats-and-Vulnerabilities/summary.md))
   * Explored the intersection of data privacy, threat actor psychology, and vulnerability management. Covered the data lifecycle, encryption (symmetric/asymmetric), hashing, the OWASP Top 10, social engineering tactics, and threat modeling frameworks (PASTA, STRIDE).
  * **Featured Project:** **[Vulnerability Assessment Report](./05-Assets-Threats-and-Vulnerabilities/Course-5-Projects/Project%201%20-%20Vulnerability%20Assessment%20Report/Vulnerability%20Assessment%20Report.md)** — Conducted a qualitative risk analysis for a public-facing database server using NIST SP 800-30 Rev. 1. Evaluated potential threat sources and events, scored their likelihood and severity, and proposed a robust remediation strategy (MFA, RBAC, IP allow-listing).
   * **Activities:**
@@ -65,4 +65,4 @@
     * **[Activity 07 - Investigating a Parking Lot USB](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2007%20-%20Investigating%20a%20parking%20lot%20USB/Parking%20Lot%20USB%20Exercise.md)**
     * **[Activity 08 - Filtering Malicious Emails](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2008%20-%20Filtering%20malicious%20emails/Phishing%20Investigation%20Report.md)**
     * **[Activity 09 - PASTA Threat Model](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2009%20-%20PASTA%20Threat%20Model/PASTA%20Threat%20Model.md)**
-
+  * **[Course 5: Assets, Threats, and Vulnerabilities](./05-Assets-Threats-and-Vulnerabilities/summary.md)**
