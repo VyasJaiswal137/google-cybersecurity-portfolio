@@ -1,4 +1,4 @@
-  # Activity 2: File Navigation, Editing, Log Filtering, and Search Operations
+# Activity 2: File Navigation, Editing, Log Filtering, and Search Operations
 
 ## Scenario & Objective
 
