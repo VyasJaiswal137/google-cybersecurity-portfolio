@@ -34,6 +34,14 @@ In this activity, I researched and compared two of the most widely used network 
 
 ---
 
+## Venn Diagram 
+
+<p align="center">
+  <img src="./Venn_diagram_comparison.png" alt="Venn Diagram for Visualization" width="750">
+</p>
+
+---
+
 ## Core Similarities
 
 1. **Both Are Open-Source Network Protocol Analyzers:** Both tools are free, community-maintained, and trusted industry standards for capturing and inspecting network traffic.
