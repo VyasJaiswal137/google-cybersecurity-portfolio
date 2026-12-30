@@ -84,3 +84,68 @@ Searching the recovered SHA-256 hash (`54e6ea47eb04634d3e87fd7787e2136ccfbcc80ad
 
 - **Immediate Containment:** Because FlagPro actively harvests stored credentials and drops secondary executables, the affected workstation should be isolated from the network immediately, and the employee's corporate and browser-stored passwords should be reset.
 - **Email & Detection Follow-Up:** Check mail gateway logs to see if any other employees received the same password-protected attachment, block `org.misecure[.]com` at the firewall/proxy, and remember never to upload sensitive internal files directly to public VirusTotal (searching by hash keeps company data private).
+
+---
+
+- [Entry 3: Phishing Alert Triage & Playbook Escalation (Ticket A-2703)](#entry-3-phishing-alert-triage--playbook-escalation-ticket-a-2703)
+
+---
+
+## Entry 3: Phishing Alert Triage & Playbook Escalation (Ticket A-2703)
+
+| Field | Details |
+| :--- | :--- |
+| **Date** | December 31, 2026 |
+| **Entry** | 3 |
+| **Description** | Followed the organization's Phishing Playbook (Version 1.0) to evaluate alert ticket `A-2703`, confirm indicators of phishing tied to the malicious `bfsvc.exe` hash from Entry 2, and escalate the ticket to a Level-2 SOC analyst. |
+| **Tool(s) Used** | Phishing Incident Response Playbook (v1.0), Alert Ticketing System, VirusTotal (prior hash verification) |
+
+### The 5 W's
+
+| Question | Findings |
+| :--- | :--- |
+| **Who caused the incident?** | An external threat actor posing as job applicant "Clyde West" using the display name `Def Communications`, a randomized address (`76tguyhh6tgftrt7tg[.]su`), and source IP `114[.]114[.]114[.]114`. |
+| **What happened?** | A phishing email carrying a password-protected executable (`bfsvc.exe`) masquerading as a resume and cover letter was sent to HR. The recipient downloaded and opened the attachment, triggering alert `A-2703` (`SERVER-MAIL Phishing attempt possible download of malware`). |
+| **When did the incident occur?** | The phishing email was sent on **Wednesday, July 20, 2022, at 09:30:14 AM**. |
+| **Where did the incident happen?** | Targeted the HR inbox (`hr@inergy.com`, IP `176.157.125.93`) on an employee workstation at the financial services company. |
+| **Why did the incident happen?** | The attacker used social engineering (a fake job application for an Infrastructure Engineer role) combined with password protection (`paradise10789`) to slip a confirmed malicious executable past automated email filters and persuade the recipient to run it. |
+
+### Phishing Flowchart (Version 1.0)
+
+```mermaid
+flowchart TD
+    Start(["Start"]) --> S1["Step 1: Receive phishing alert"]
+    S1 --> S2["Step 2: Evaluate the alert"]
+    S2 --> S30{"Step 3.0: Does the email contain any links or attachments?"}
+    S30 -->|NO| S4["Step 4: Close the alert ticket"]
+    S30 -->|YES| S31{"Step 3.1: Are the links or attachments malicious?"}
+    S31 -->|NO| S4
+    S31 -->|YES| S32["Step 3.2: Update the alert ticket and escalate"]
+    S4 --> End(["End"])
+    S32 --> End
+```
+
+### Playbook Walkthrough (Phishing Playbook v1.0)
+
+1. **Step 1 & Status Update (`Open` → `Investigating`):** Accessed alert ticket `A-2703` (`Medium` severity) and moved the ticket status to **Investigating**.
+2. **Step 2 — Evaluate the Alert:** Reviewed the email headers, body, and attachment details, identifying multiple clear phishing indicators:
+   - **Sender Identity Mismatch:** Three completely inconsistent identities—display name `Def Communications`, randomized `.su` sender string `76tguyhh6tgftrt7tg[.]su`, and email signature `Clyde West`.
+   - **Spelling & Grammar Errors:** Typos in both the subject line (`Infrastructure Egnieer role`) and greeting (`Dear HR at Ingergy,`), along with awkward phrasing (`I am writing for to express my interest...`, `There is attached my resume...`).
+   - **Suspicious Attachment & Evasion Tactic:** Claimed to attach a resume and cover letter, yet attached a Windows executable (`bfsvc.exe`) protected with a password (`paradise10789`) provided right in the email body.
+3. **Step 3.0 — Links or Attachments Present?** **Yes** — contains the attachment `bfsvc.exe`.
+4. **Step 3.1 — Malicious?** **Yes** — SHA-256 hash `54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b` was previously confirmed malicious in VirusTotal (53/70 vendor detections, FlagPro trojan).
+5. **Step 3.2 — Update & Escalate:** Changed ticket status to **Escalated** and documented findings for a Level-2 SOC analyst.
+
+### Updated Alert Ticket (`A-2703`)
+
+| Ticket ID | Alert Message | Severity | Details | Ticket Status |
+| :--- | :--- | :--- | :--- | :--- |
+| `A-2703` | `SERVER-MAIL Phishing attempt possible download of malware` | Medium | The user may have opened a malicious email and opened attachments or clicked links. | **Escalated** |
+
+**Ticket Comments:**
+> Alert `A-2703` was triggered after an employee in HR (`hr@inergy.com`) received a phishing email and downloaded/opened its attachment (`bfsvc.exe`). Evaluation of the email revealed multiple phishing indicators: a clear mismatch between the display name (`Def Communications`), the randomized sender address (`76tguyhh6tgftrt7tg[.]su`), and the signature (`Clyde West`); spelling and grammar errors in the subject (`Egnieer`), company name (`Ingergy`), and body; and a password-protected executable (`bfsvc.exe`, password `paradise10789`) disguised as a resume. Because the attachment's SHA-256 hash (`54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b`) is confirmed malicious and the alert carries a Medium severity rating, I am escalating this ticket to a Level-2 SOC analyst in accordance with Phishing Playbook v1.0 (Step 3.2) for containment and deeper investigation.
+
+### Additional Notes
+
+- **Handoff Priorities for Tier 2:** Confirm whether `bfsvc.exe` executed on the HR workstation (`176.157.125.93`), isolate the host if compromised, check for unauthorized child executables or outbound C2 traffic to `org.misecure[.]com`, and block sender IP `114[.]114[.]114[.]114` and the `.su` sender at the mail gateway.
+- **Playbook Takeaway:** Even when an alert starts at `Medium` severity, combining header analysis, social-engineering red flags, and verified hash intelligence makes the escalation decision clear and well-documented.
