@@ -52,6 +52,10 @@ Blocking a single IP address in isolation rarely stops a campaign. Analysts enri
 
 **VirusTotal** lets analysts inspect suspicious files, hashes, URLs, domains, and IP addresses across dozens of security engines:
 
+<p align="center">
+  <img src="./VirusTotalReportImage.png" alt="A sample report image from VirusTotal" width="680">
+</p>
+
 | Report Section | What It Provides |
 | :--- | :--- |
 | **Detection** | Verdicts (`malicious`, `suspicious`, `unsafe`, etc.) from third-party security vendors. |
