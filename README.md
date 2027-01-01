@@ -16,7 +16,9 @@
   * **Course 2: Play It Safe: Manage Security Risks** — Completed ([View Summary & Project](./02-risk-management/Course-2-summary.md))
   * **Course 3: Connect and Protect: Networks and Network Security** — Completed ([View Summary & Project](./03-network-and-network-security/summary.md))
   * **Course 4: Tools of the Trade: Linux and SQL** — Completed ([View Summary & Project](./04-Linux-and-SQL/summary.md))
-  * **Course 5: Assets, Threats, and Vulnerabilities** — Completed ([View Summary & Projects](./05-Assets-Threats-and-Vulnerabilities))
+  * **Course 5: Assets, Threats, and Vulnerabilities** — Completed ([View Summary & Projects](./05-Assets-Threats-and-Vulnerabilities/summary.md))
+  * **Course 6: Sound the Alarm: Detection and Response** — Completed ([View Summary & Project](./06-Detection-and-Response/summary.md))
+  * **Course 7: Automate Cybersecurity Tasks with Python** — Pending ⏳
 
 ---
 
@@ -52,9 +54,9 @@
     * **[Activity 6 - More Filters 2](./04-Linux-and-SQL/Course-4-Activities/Activity%206%20-%20More%20FIlters%202/More%20Filters%202.md)**
     * **[Activity 7 - Joining Tables](./04-Linux-and-SQL/Course-4-Activities/Activity%207%20-%20Joining%20Tables/Join%20Tables%20in%20SQL.md)**
 
-* **Course 5: Assets, Threats, and Vulnerabilities** — Completed ([View Summary & Projects](./05-Assets-Threats-and-Vulnerabilities/summary.md))
+* **[Course 5: Assets, Threats, and Vulnerabilities](./05-Assets-Threats-and-Vulnerabilities/summary.md)**
   * Explored the intersection of data privacy, threat actor psychology, and vulnerability management. Covered the data lifecycle, encryption (symmetric/asymmetric), hashing, the OWASP Top 10, social engineering tactics, and threat modeling frameworks (PASTA, STRIDE).
- * **Featured Project:** **[Vulnerability Assessment Report](./05-Assets-Threats-and-Vulnerabilities/Course-5-Projects/Project%201%20-%20Vulnerability%20Assessment%20Report/Vulnerability%20Assessment%20Report.md)** — Conducted a qualitative risk analysis for a public-facing database server using NIST SP 800-30 Rev. 1. Evaluated potential threat sources and events, scored their likelihood and severity, and proposed a robust remediation strategy (MFA, RBAC, IP allow-listing).
+  * **Featured Project:** **[Vulnerability Assessment Report](./05-Assets-Threats-and-Vulnerabilities/Course-5-Projects/Project%201%20-%20Vulnerability%20Assessment%20Report/Vulnerability%20Assessment%20Report.md)** — Conducted a qualitative risk analysis for a public-facing database server using NIST SP 800-30 Rev. 1. Evaluated potential threat sources and events, scored their likelihood and severity, and proposed a robust remediation strategy (MFA, RBAC, IP allow-listing).
   * **Activities:**
     * **[Activity 01 - Asset Classification](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2001%20-%20Asset%20classification/Asset%20classification.md)**
     * **[Activity 02 - Risk Classification](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2002%20-%20Risk%20Classification/Risk%20Register.md)**
@@ -65,4 +67,12 @@
     * **[Activity 07 - Investigating a Parking Lot USB](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2007%20-%20Investigating%20a%20parking%20lot%20USB/Parking%20Lot%20USB%20Exercise.md)**
     * **[Activity 08 - Filtering Malicious Emails](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2008%20-%20Filtering%20malicious%20emails/Phishing%20Investigation%20Report.md)**
     * **[Activity 09 - PASTA Threat Model](./05-Assets-Threats-and-Vulnerabilities/Course-5-Activities/Activity%2009%20-%20PASTA%20Threat%20Model/PASTA%20Threat%20Model.md)**
-  * **[Course 5: Assets, Threats, and Vulnerabilities](./05-Assets-Threats-and-Vulnerabilities/summary.md)**
+
+* **[Course 6: Sound the Alarm — Detection and Response](./06-Detection-and-Response/summary.md)**
+  * Focused on active security operations: the NIST incident response lifecycle, network traffic monitoring and packet analysis (`Wireshark`, `tcpdump`), threat intelligence and IoC triage (VirusTotal, Pyramid of Pain, playbooks), Suricata IDS rules/logs, and SIEM querying (Splunk SPL & Chronicle UDM).
+  * **Featured Project:** **[Incident Handler's Journal](./06-Detection-and-Response/Course-6-Projects/Incident-Handlers-Journal.md)** — Documented three progressive SOC incident investigations covering a healthcare ransomware attack (5 W's), FlagPro trojan hash analysis with Pyramid of Pain IoC mapping, and a phishing playbook triage/escalation for Alert Ticket `A-2703`.
+  * **Activities:**
+    * **[Activity 01 - Wireshark Packet Analysis](./06-Detection-and-Response/Course-6-Activities/Activity%2001%20-%20Wireshark%20Packet%20Analysis/Wireshark%20Packet%20Analysis.md)**
+    * **[Activity 02 - Capturing Traffic with tcpdump](./06-Detection-and-Response/Course-6-Activities/Activity%2002%20-%20Capturing%20Traffic%20with%20tcpdump/Capturing%20Traffic%20with%20tcpdump.md)**
+    * **[Activity 03 - Wireshark vs tcpdump](./06-Detection-and-Response/Course-6-Activities/Activity%2003%20-%20Wireshark%20vs%20tcpdump/Wireshark%20vs%20tcpdump.md)**
+    * **[Activity 04 - Suricata Rules and Logs](./06-Detection-and-Response/Course-6-Activities/Activity%2004%20-%20Suricata%20Rules%20and%20Logs/Suricata%20Rules%20and%20Logs.md)**
